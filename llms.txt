@@ -1,3 +1,24 @@
 # ToolNest
-Free online calculators and converters by AN Productions. 20 tools: Mortgage Calculator, Loan Calculator, Compound Interest Calculator, Savings Goal Calculator, Tip Calculator, Salary Calculator, Percentage Calculator, Discount Calculator, Sales Tax Calculator, ROI Calculator, Length Converter, Weight Converter, Temperature Converter, Gallons to Liters Converter, Speed Converter, BMI Calculator, Age Calculator, Date Difference Calculator, Word Counter, Password Generator.
+Free online calculators and converters by AN Productions, made for people in the United States: American English, USD and US units first, instant results in the browser, no sign-up.
 Home: https://an-toolnest.pages.dev/
+Sitemap: https://an-toolnest.pages.dev/sitemap.xml
+- Mortgage Calculator: https://an-toolnest.pages.dev/tools/mortgage-calculator/
+- Loan Calculator: https://an-toolnest.pages.dev/tools/loan-calculator/
+- Compound Interest Calculator: https://an-toolnest.pages.dev/tools/compound-interest-calculator/
+- Savings Goal Calculator: https://an-toolnest.pages.dev/tools/savings-goal-calculator/
+- Tip Calculator: https://an-toolnest.pages.dev/tools/tip-calculator/
+- Salary Calculator: https://an-toolnest.pages.dev/tools/salary-calculator/
+- Percentage Calculator: https://an-toolnest.pages.dev/tools/percentage-calculator/
+- Discount Calculator: https://an-toolnest.pages.dev/tools/discount-calculator/
+- Sales Tax Calculator: https://an-toolnest.pages.dev/tools/sales-tax-calculator/
+- ROI Calculator: https://an-toolnest.pages.dev/tools/roi-calculator/
+- Length Converter: https://an-toolnest.pages.dev/tools/length-converter/
+- Weight Converter: https://an-toolnest.pages.dev/tools/weight-converter/
+- Temperature Converter: https://an-toolnest.pages.dev/tools/temperature-converter/
+- Gallons to Liters Converter: https://an-toolnest.pages.dev/tools/volume-converter/
+- Speed Converter: https://an-toolnest.pages.dev/tools/speed-converter/
+- BMI Calculator: https://an-toolnest.pages.dev/tools/bmi-calculator/
+- Age Calculator: https://an-toolnest.pages.dev/tools/age-calculator/
+- Date Difference Calculator: https://an-toolnest.pages.dev/tools/date-difference-calculator/
+- Word Counter: https://an-toolnest.pages.dev/tools/word-counter/
+- Password Generator: https://an-toolnest.pages.dev/tools/password-generator/
