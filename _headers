@@ -6,3 +6,6 @@
   Strict-Transport-Security: max-age=31536000; includeSubDomains
   X-Permitted-Cross-Domain-Policies: none
   Cache-Control: public, max-age=3600
+  Cross-Origin-Opener-Policy: same-origin-allow-popups
+/og-cover.jpg
+  Cache-Control: public, max-age=604800
