@@ -22,3 +22,92 @@ Sitemap: https://an-toolnest.pages.dev/sitemap.xml
 - Date Difference Calculator: https://an-toolnest.pages.dev/tools/date-difference-calculator/
 - Word Counter: https://an-toolnest.pages.dev/tools/word-counter/
 - Password Generator: https://an-toolnest.pages.dev/tools/password-generator/
+- Auto Loan Calculator: https://an-toolnest.pages.dev/tools/auto-loan-calculator/
+- Retirement Calculator: https://an-toolnest.pages.dev/tools/retirement-calculator/
+- Income Tax Calculator: https://an-toolnest.pages.dev/tools/income-tax-calculator/
+- Inflation Calculator: https://an-toolnest.pages.dev/tools/inflation-calculator/
+- Investment Calculator: https://an-toolnest.pages.dev/tools/investment-calculator/
+- Credit Card Payoff Calculator: https://an-toolnest.pages.dev/tools/credit-card-payoff-calculator/
+- Student Loan Calculator: https://an-toolnest.pages.dev/tools/student-loan-calculator/
+- Home Affordability Calculator: https://an-toolnest.pages.dev/tools/home-affordability-calculator/
+- Emergency Fund Calculator: https://an-toolnest.pages.dev/tools/emergency-fund-calculator/
+- Net Worth Calculator: https://an-toolnest.pages.dev/tools/net-worth-calculator/
+- Overtime Pay Calculator: https://an-toolnest.pages.dev/tools/overtime-pay-calculator/
+- Commission Calculator: https://an-toolnest.pages.dev/tools/commission-calculator/
+- Calorie Calculator: https://an-toolnest.pages.dev/tools/calorie-calculator/
+- BMR Calculator: https://an-toolnest.pages.dev/tools/bmr-calculator/
+- Body Fat Calculator: https://an-toolnest.pages.dev/tools/body-fat-calculator/
+- Ideal Weight Calculator: https://an-toolnest.pages.dev/tools/ideal-weight-calculator/
+- Water Intake Calculator: https://an-toolnest.pages.dev/tools/water-intake-calculator/
+- Heart Rate Zone Calculator: https://an-toolnest.pages.dev/tools/heart-rate-calculator/
+- Pregnancy Due Date Calculator: https://an-toolnest.pages.dev/tools/due-date-calculator/
+- Protein Calculator: https://an-toolnest.pages.dev/tools/protein-calculator/
+- GPA Calculator: https://an-toolnest.pages.dev/tools/gpa-calculator/
+- Scientific Calculator: https://an-toolnest.pages.dev/tools/scientific-calculator/
+- Fraction Calculator: https://an-toolnest.pages.dev/tools/fraction-calculator/
+- Percentage Change Calculator: https://an-toolnest.pages.dev/tools/percentage-change-calculator/
+- Quadratic Formula Calculator: https://an-toolnest.pages.dev/tools/quadratic-calculator/
+- Area Calculator: https://an-toolnest.pages.dev/tools/area-calculator/
+- Volume Calculator: https://an-toolnest.pages.dev/tools/volume-calculator/
+- Average Calculator: https://an-toolnest.pages.dev/tools/average-calculator/
+- Ratio Calculator: https://an-toolnest.pages.dev/tools/ratio-calculator/
+- Standard Deviation Calculator: https://an-toolnest.pages.dev/tools/standard-deviation-calculator/
+- Exponent Calculator: https://an-toolnest.pages.dev/tools/exponent-calculator/
+- Area Converter: https://an-toolnest.pages.dev/tools/area-converter/
+- Data Storage Converter: https://an-toolnest.pages.dev/tools/data-storage-converter/
+- Time Converter: https://an-toolnest.pages.dev/tools/time-converter/
+- MPG Converter: https://an-toolnest.pages.dev/tools/fuel-economy-converter/
+- Cooking Converter: https://an-toolnest.pages.dev/tools/cooking-converter/
+- Pressure Converter: https://an-toolnest.pages.dev/tools/pressure-converter/
+- Countdown Calculator: https://an-toolnest.pages.dev/tools/countdown-calculator/
+- Time Duration Calculator: https://an-toolnest.pages.dev/tools/time-duration-calculator/
+- Case Converter: https://an-toolnest.pages.dev/tools/case-converter/
+- Random Number Generator: https://an-toolnest.pages.dev/tools/random-number-generator/
+- Debt-to-Income Calculator: https://an-toolnest.pages.dev/tools/debt-to-income-calculator/
+- CD Calculator: https://an-toolnest.pages.dev/tools/cd-calculator/
+- Paycheck Calculator: https://an-toolnest.pages.dev/tools/paycheck-calculator/
+- Break-Even Calculator: https://an-toolnest.pages.dev/tools/break-even-calculator/
+- Profit Margin Calculator: https://an-toolnest.pages.dev/tools/profit-margin-calculator/
+- Depreciation Calculator: https://an-toolnest.pages.dev/tools/depreciation-calculator/
+- Present Value Calculator: https://an-toolnest.pages.dev/tools/present-value-calculator/
+- Annuity Calculator: https://an-toolnest.pages.dev/tools/annuity-calculator/
+- Property Tax Calculator: https://an-toolnest.pages.dev/tools/property-tax-calculator/
+- Rent Affordability Calculator: https://an-toolnest.pages.dev/tools/rent-affordability-calculator/
+- Macro Calculator: https://an-toolnest.pages.dev/tools/macro-calculator/
+- Waist-to-Hip Ratio Calculator: https://an-toolnest.pages.dev/tools/waist-to-hip-calculator/
+- Running Pace Calculator: https://an-toolnest.pages.dev/tools/pace-calculator/
+- One Rep Max Calculator: https://an-toolnest.pages.dev/tools/one-rep-max-calculator/
+- Calories Burned Calculator: https://an-toolnest.pages.dev/tools/calories-burned-calculator/
+- Sleep Calculator: https://an-toolnest.pages.dev/tools/sleep-calculator/
+- Body Surface Area Calculator: https://an-toolnest.pages.dev/tools/body-surface-area-calculator/
+- Lean Body Mass Calculator: https://an-toolnest.pages.dev/tools/lean-body-mass-calculator/
+- Pythagorean Theorem Calculator: https://an-toolnest.pages.dev/tools/pythagorean-calculator/
+- Circle Calculator: https://an-toolnest.pages.dev/tools/circle-calculator/
+- Slope Calculator: https://an-toolnest.pages.dev/tools/slope-calculator/
+- Distance & Midpoint Calculator: https://an-toolnest.pages.dev/tools/distance-calculator/
+- Prime Number Checker: https://an-toolnest.pages.dev/tools/prime-number-checker/
+- GCD & LCM Calculator: https://an-toolnest.pages.dev/tools/gcd-lcm-calculator/
+- Combination & Permutation Calculator: https://an-toolnest.pages.dev/tools/combination-permutation-calculator/
+- Probability Calculator: https://an-toolnest.pages.dev/tools/probability-calculator/
+- Arithmetic Sequence Calculator: https://an-toolnest.pages.dev/tools/arithmetic-sequence-calculator/
+- Logarithm Calculator: https://an-toolnest.pages.dev/tools/logarithm-calculator/
+- Rounding Calculator: https://an-toolnest.pages.dev/tools/rounding-calculator/
+- Percentage Error Calculator: https://an-toolnest.pages.dev/tools/percentage-error-calculator/
+- Angle Converter: https://an-toolnest.pages.dev/tools/angle-converter/
+- Energy Converter: https://an-toolnest.pages.dev/tools/energy-converter/
+- Power Converter: https://an-toolnest.pages.dev/tools/power-converter/
+- Binary Converter: https://an-toolnest.pages.dev/tools/binary-converter/
+- Hex to Decimal Converter: https://an-toolnest.pages.dev/tools/hex-converter/
+- Roman Numeral Converter: https://an-toolnest.pages.dev/tools/roman-numeral-converter/
+- Shoe Size Converter: https://an-toolnest.pages.dev/tools/shoe-size-converter/
+- Density Converter: https://an-toolnest.pages.dev/tools/density-converter/
+- Frequency Converter: https://an-toolnest.pages.dev/tools/frequency-converter/
+- Business Days Calculator: https://an-toolnest.pages.dev/tools/business-days-calculator/
+- Day of Year Calculator: https://an-toolnest.pages.dev/tools/day-of-year-calculator/
+- Date Add Calculator: https://an-toolnest.pages.dev/tools/date-add-calculator/
+- Work Hours Calculator: https://an-toolnest.pages.dev/tools/work-hours-calculator/
+- URL Slug Generator: https://an-toolnest.pages.dev/tools/slug-generator/
+- Lorem Ipsum Generator: https://an-toolnest.pages.dev/tools/lorem-ipsum-generator/
+- Password Strength Checker: https://an-toolnest.pages.dev/tools/password-strength-checker/
+- UUID Generator: https://an-toolnest.pages.dev/tools/uuid-generator/
+- Text Reverser: https://an-toolnest.pages.dev/tools/text-reverser/
