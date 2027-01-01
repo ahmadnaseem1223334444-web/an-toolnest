@@ -111,3 +111,55 @@ Sitemap: https://an-toolnest.pages.dev/sitemap.xml
 - Password Strength Checker: https://an-toolnest.pages.dev/tools/password-strength-checker/
 - UUID Generator: https://an-toolnest.pages.dev/tools/uuid-generator/
 - Text Reverser: https://an-toolnest.pages.dev/tools/text-reverser/
+- 401(k) Calculator: https://an-toolnest.pages.dev/tools/401k-calculator/
+- Mortgage Refinance Calculator: https://an-toolnest.pages.dev/tools/mortgage-refinance-calculator/
+- Mortgage Payoff Calculator: https://an-toolnest.pages.dev/tools/mortgage-payoff-calculator/
+- Rent vs Buy Calculator: https://an-toolnest.pages.dev/tools/rent-vs-buy-calculator/
+- Car Lease Calculator: https://an-toolnest.pages.dev/tools/car-lease-calculator/
+- Simple Interest Calculator: https://an-toolnest.pages.dev/tools/simple-interest-calculator/
+- Rule of 72 Calculator: https://an-toolnest.pages.dev/tools/rule-of-72-calculator/
+- Budget Calculator (50/30/20): https://an-toolnest.pages.dev/tools/budget-calculator/
+- Take-Home Pay Calculator: https://an-toolnest.pages.dev/tools/take-home-pay-calculator/
+- Capital Gains Tax Calculator: https://an-toolnest.pages.dev/tools/capital-gains-tax-calculator/
+- Dividend Yield Calculator: https://an-toolnest.pages.dev/tools/dividend-yield-calculator/
+- Markup Calculator: https://an-toolnest.pages.dev/tools/markup-calculator/
+- Ovulation Calculator: https://an-toolnest.pages.dev/tools/ovulation-calculator/
+- Period Calculator: https://an-toolnest.pages.dev/tools/period-calculator/
+- Blood Pressure Calculator: https://an-toolnest.pages.dev/tools/blood-pressure-calculator/
+- Steps to Miles Calculator: https://an-toolnest.pages.dev/tools/steps-to-miles-calculator/
+- VO2 Max Calculator: https://an-toolnest.pages.dev/tools/vo2-max-calculator/
+- BAC Calculator: https://an-toolnest.pages.dev/tools/bac-calculator/
+- Caffeine Calculator: https://an-toolnest.pages.dev/tools/caffeine-calculator/
+- Pregnancy Weight Gain Calculator: https://an-toolnest.pages.dev/tools/pregnancy-weight-gain-calculator/
+- Triangle Calculator: https://an-toolnest.pages.dev/tools/triangle-calculator/
+- Ohms Law Calculator: https://an-toolnest.pages.dev/tools/ohms-law-calculator/
+- Z-Score Calculator: https://an-toolnest.pages.dev/tools/z-score-calculator/
+- Variance Calculator: https://an-toolnest.pages.dev/tools/variance-calculator/
+- Mode Calculator: https://an-toolnest.pages.dev/tools/mode-calculator/
+- Linear Equation Calculator: https://an-toolnest.pages.dev/tools/linear-equation-calculator/
+- Scientific Notation Converter: https://an-toolnest.pages.dev/tools/scientific-notation-converter/
+- Number to Words Converter: https://an-toolnest.pages.dev/tools/number-to-words-converter/
+- Derivative Calculator (Power Rule): https://an-toolnest.pages.dev/tools/derivative-calculator/
+- Matrix Determinant Calculator: https://an-toolnest.pages.dev/tools/matrix-determinant-calculator/
+- CM to Inches Converter: https://an-toolnest.pages.dev/tools/cm-to-inches-converter/
+- Inches to CM Converter: https://an-toolnest.pages.dev/tools/inches-to-cm-converter/
+- KG to LBS Converter: https://an-toolnest.pages.dev/tools/kg-to-lbs-converter/
+- LBS to KG Converter: https://an-toolnest.pages.dev/tools/lbs-to-kg-converter/
+- Feet to Meters Converter: https://an-toolnest.pages.dev/tools/feet-to-meters-converter/
+- Liters to Gallons Converter: https://an-toolnest.pages.dev/tools/liters-to-gallons-converter/
+- Fahrenheit to Celsius Converter: https://an-toolnest.pages.dev/tools/fahrenheit-to-celsius-converter/
+- Celsius to Fahrenheit Converter: https://an-toolnest.pages.dev/tools/celsius-to-fahrenheit-converter/
+- MPH to KMH Converter: https://an-toolnest.pages.dev/tools/mph-to-kmh-converter/
+- Torque Converter: https://an-toolnest.pages.dev/tools/torque-converter/
+- Age Difference Calculator: https://an-toolnest.pages.dev/tools/age-difference-calculator/
+- Months Between Dates Calculator: https://an-toolnest.pages.dev/tools/months-between-dates-calculator/
+- Leap Year Checker: https://an-toolnest.pages.dev/tools/leap-year-checker/
+- Day of Week Calculator: https://an-toolnest.pages.dev/tools/day-of-week-calculator/
+- Week Number Calculator: https://an-toolnest.pages.dev/tools/week-number-calculator/
+- Character Counter: https://an-toolnest.pages.dev/tools/character-counter/
+- Base64 Encoder / Decoder: https://an-toolnest.pages.dev/tools/base64-encoder-decoder/
+- URL Encoder / Decoder: https://an-toolnest.pages.dev/tools/url-encoder-decoder/
+- Morse Code Converter: https://an-toolnest.pages.dev/tools/morse-code-converter/
+- Palindrome Checker: https://an-toolnest.pages.dev/tools/palindrome-checker/
+- Duplicate Line Remover: https://an-toolnest.pages.dev/tools/duplicate-line-remover/
+- Sort Lines Alphabetically: https://an-toolnest.pages.dev/tools/sort-lines/
