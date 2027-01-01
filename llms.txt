@@ -163,3 +163,4 @@ Sitemap: https://an-toolnest.pages.dev/sitemap.xml
 - Palindrome Checker: https://an-toolnest.pages.dev/tools/palindrome-checker/
 - Duplicate Line Remover: https://an-toolnest.pages.dev/tools/duplicate-line-remover/
 - Sort Lines Alphabetically: https://an-toolnest.pages.dev/tools/sort-lines/
+- Gas Mileage Calculator (MPG): https://an-toolnest.pages.dev/tools/gas-mileage-calculator/
