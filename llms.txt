@@ -164,3 +164,17 @@ Sitemap: https://an-toolnest.pages.dev/sitemap.xml
 - Duplicate Line Remover: https://an-toolnest.pages.dev/tools/duplicate-line-remover/
 - Sort Lines Alphabetically: https://an-toolnest.pages.dev/tools/sort-lines/
 - Gas Mileage Calculator (MPG): https://an-toolnest.pages.dev/tools/gas-mileage-calculator/
+- AI Text Detector: https://an-toolnest.pages.dev/tools/ai-text-detector/
+- AI Humanizer: https://an-toolnest.pages.dev/tools/ai-humanizer/
+- Paraphrasing Tool: https://an-toolnest.pages.dev/tools/paraphrasing-tool/
+- AI Text Summarizer: https://an-toolnest.pages.dev/tools/ai-text-summarizer/
+- AI Grammar Checker: https://an-toolnest.pages.dev/tools/ai-grammar-checker/
+- AI Essay Outline Generator: https://an-toolnest.pages.dev/tools/ai-essay-outline-generator/
+- AI Title Generator: https://an-toolnest.pages.dev/tools/ai-title-generator/
+- AI Business Name Generator: https://an-toolnest.pages.dev/tools/ai-business-name-generator/
+- AI Email Writer: https://an-toolnest.pages.dev/tools/ai-email-writer/
+- AI Cover Letter Generator: https://an-toolnest.pages.dev/tools/ai-cover-letter-generator/
+- AI Resume Bullet Generator: https://an-toolnest.pages.dev/tools/ai-resume-bullet-generator/
+- AI Prompt Generator: https://an-toolnest.pages.dev/tools/ai-prompt-generator/
+- AI Username Generator: https://an-toolnest.pages.dev/tools/ai-username-generator/
+- AI Hashtag Generator: https://an-toolnest.pages.dev/tools/ai-hashtag-generator/
